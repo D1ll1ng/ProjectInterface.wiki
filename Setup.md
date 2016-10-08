@@ -6,11 +6,11 @@ First
 
 ## Download And install
 
-Nodejs
-Grunt(don't install)
-materializecss(Unpack in work folder)
-GitBash(set it up with text editor terminal)
-install cli (npm install -g grunt-cli)
+* Nodejs
+* Grunt(don't install)
+* materializecss(Unpack in work folder)
+* GitBash(set it up with text editor terminal)
+* install cli (npm install -g grunt-cli)
 
 ## Make Work folder
 
