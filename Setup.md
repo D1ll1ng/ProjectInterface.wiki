@@ -14,6 +14,9 @@ First
 
 ## Make Work folder
 
+## to make grunt work install needed stuff
+https://www.npmjs.com/package/grunt-eslint
+
 ## Good Setup videos
 https://www.youtube.com/watch?v=gAWiXbT599E
 
