@@ -19,7 +19,7 @@ https://www.npmjs.com/package/grunt-eslint
 
 ### Speed up grunt
 * grunt-concurrent 60% - 70% speed up
-* grunt-newer
+* grunt-newer up to 40%
 
 ## Good Setup videos
 https://www.youtube.com/watch?v=gAWiXbT599E
