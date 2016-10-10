@@ -14,8 +14,12 @@ First
 
 ## Make Work folder
 
-## to make grunt work install needed stuff
+## Make grunt work install needed stuff
 https://www.npmjs.com/package/grunt-eslint
+
+### Speed up grunt
+grunt-concurrent 60% - 70% speed up
+grunt-newer
 
 ## Good Setup videos
 https://www.youtube.com/watch?v=gAWiXbT599E
